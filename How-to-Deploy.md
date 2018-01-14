@@ -20,10 +20,9 @@ In this (page)[https://github.com/levindoneto/IoT-Modelling-Tool]
 1. Click _Clone or download_
 2. Click _Download ZIP_
 
-
 ### Run the platform
 #### Create the Local Server
-1. Go to the repository's folder in your machine
+1. Go to the repository's folder on your machine
 2. Go to _scripts/_
 3. In the computer's terminal
 4. Run the script which matches with your configurations (initIoT-MT_<YOUR_OS>-Python<PYTHON_VERSION>.sh)
@@ -49,4 +48,21 @@ $ ./initIoT-MT_Linux-Python3.sh
 
 #### Access the Platform in a Browser
 
-Go to [localhost:8080](http://localhost:9090)
+Go to [localhost:8080](http://localhost:8080)
+
+### Bundle the Scripts in Case of Modifications in the [Digital Environment](https://github.com/levindoneto/IoT-Modelling-Tool/tree/master/public/app/modules/dashboard/digital_environment)
+
+1. Go to the repository's folder on your machine
+2. Go to _scripts/_
+3. In the computer's terminal
+4. Run the following script
+
+#### Windows
+```terminal
+$ bash bundle.sh
+```
+
+#### Linux
+```terminal
+$ ./bundle.sh
+```
