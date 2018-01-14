@@ -1,8 +1,26 @@
-# For the First Time
+## Logging in and Signing Up
 
-## Create an Account
+### Click the Button _Login/Register_
+![Homepage](https://user-images.githubusercontent.com/12832687/34921146-77c353b0-f97e-11e7-82a4-a9cc45e4b749.png)
 
-# Already a User
+#### You will be redirected to the following page
 
-## Login
+![LoginAndRegister](https://user-images.githubusercontent.com/12832687/34921170-cd71e772-f97e-11e7-95a8-9c512b646ee8.png)
 
+#### For the First Time
+
+1. Click the button _Register_.
+2. Fill the needed information out.
+  * Email.
+  * Username.
+  * Password.
+  * Is Admin (Admins have advanced options on the platform's menu).
+3. Click the button _Register_.
+4. The system will redirect you to the _My Account_ page once you sign up for it.
+
+#### Already a User
+
+1. Fill the needed information out.
+  * E-mail.
+  * Password.
+2. The system will redirect you to the _My Account_ page.
