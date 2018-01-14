@@ -1,1 +1,52 @@
-Welcome to the IoT-Modeling-Tool wiki!
+## In order to deploy the platform on your machine, you need to:
+
+### Have the following requirements installed
+* [NPM](https://www.npmjs.com/get-npm)
+* [Python](https://www.python.org/downloads)
+
+### Get the Repository
+
+#### By Cloning the Github Repository
+
+In the computer's terminal
+```terminal
+$ https://github.com/levindoneto/IoT-Modelling-Tool.git
+```
+
+#### By Downloading the ZIP file
+
+In this (page)[https://github.com/levindoneto/IoT-Modelling-Tool]
+
+1. Click _Clone or download_
+2. Click _Download ZIP_
+
+
+### Run the platform
+#### Create the Local Server
+1. Go to the repository's folder in your machine
+2. Go to _scripts/_
+3. In the computer's terminal
+4. Run the script which matches with your configurations (initIoT-MT_<YOUR_OS>-Python<PYTHON_VERSION>.sh)
+#### Windows
+##### Python 2 or Superior
+```terminal
+$ initIoT-MT_Linux-Python2.sh
+```
+##### Python 3 or Superior
+```terminal
+$ bash initIoT-MT_Linux-Python3.sh
+```
+
+#### Linux
+##### Python 2 or Superior
+```terminal
+$ ./initIoT-MT_Linux-Python2.sh
+```
+##### Python 3 or Superior
+```terminal
+$ ./initIoT-MT_Linux-Python3.sh
+```
+
+#### Access the Platform in a Browser
+
+Go to [localhost:8080](http://localhost:9090)
