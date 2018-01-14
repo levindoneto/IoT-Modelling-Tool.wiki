@@ -50,6 +50,13 @@ $ ./initIoT-MT_Linux-Python3.sh
 
 Go to [localhost:8080](http://localhost:8080)
 
+##### Supported Browsers
+
+* [Chromium](https://www.chromium.org)
+* [Google Chrome](https://www.google.com/chrome/index.html)
+* [Microsoft Edge](https://www.microsoft.com/en-us/windows/microsoft-edge)
+* [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/)
+
 ### Bundle the Scripts in Case of Modifications in the [Digital Environment](https://github.com/levindoneto/IoT-Modelling-Tool/tree/master/public/app/modules/dashboard/digital_environment)
 
 1. Go to the repository's folder on your machine
