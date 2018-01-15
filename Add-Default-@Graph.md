@@ -3,8 +3,8 @@
 ### For adding a new IoT Lite element context
 
 1.  Fill out the inputs. 
-  * The Id must be unique, otherwise the system warns about it.
-  * The elements must follow a standard format.
+    * The Id must be unique, otherwise the system warns about it.
+    * The elements must follow a standard format.
 
 #### Standard format for the IoT Lite Graph elements
 
