@@ -10,7 +10,7 @@
 
 In the computer's terminal
 ```terminal
-$ https://github.com/levindoneto/IoT-Modelling-Tool.git
+$ git clone https://github.com/levindoneto/IoT-Modelling-Tool.git
 ```
 
 #### By Downloading the ZIP file
