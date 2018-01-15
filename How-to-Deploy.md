@@ -1,6 +1,4 @@
-## In order to deploy the platform on your machine, you need to:
-
-### Have the following requirements installed
+### Requirements for the operating system Windows
 * [NPM](https://www.npmjs.com/get-npm)
 * [Python](https://www.python.org/downloads)
 
@@ -67,11 +65,15 @@ Go to [localhost:8080](http://localhost:8080)
 4. Run the following script
 
 #### Windows
+
+*  It uses **npm**.
 ```terminal
-$ sh bundle.sh
+$ sh bundle_windows.sh
 ```
 
 #### Linux
+
+*  **npm** is installed via `sudo-apt get install npm`.
 ```terminal
-$ ./bundle.sh
+$ ./bundle_linux.sh
 ```
