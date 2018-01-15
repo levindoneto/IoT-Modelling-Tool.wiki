@@ -12,8 +12,12 @@
 {
 "@graph": [
         {
-            "key_0": "value_0",
-            "key_n": "value_n"
+            "key_0_element_0": "value_0_element_0",
+            "key_n_element_0": "value_n_element_0"
+        },
+        {
+            "key_0_element_n": "value_0_element_n",
+            "key_n_element_n": "value_n_element_n"
         }
 ]
 }
