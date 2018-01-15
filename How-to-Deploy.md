@@ -32,21 +32,20 @@ In this [page](https://github.com/levindoneto/IoT-Modelling-Tool)
 
 ##### Python 2 or Superior
 ```terminal
-$ sh initIoT-MT_Linux-Python2.sh
+$ sh init_Py2.sh
 ```
 ##### Python 3 or Superior
 ```terminal
-$ sh initIoT-MT_Linux-Python3.sh
+$ sh init_Py3.sh
 ```
-
 #### Linux
 ##### Python 2 or Superior
 ```terminal
-$ ./initIoT-MT_Linux-Python2.sh
+$ ./init_Py2.sh
 ```
 ##### Python 3 or Superior
 ```terminal
-$ ./initIoT-MT_Linux-Python3.sh
+$ ./init_Py3.sh
 ```
 
 #### Access the Platform in a Browser
