@@ -80,3 +80,24 @@ $ sh bundle_windows.sh
 ```terminal
 $ ./bundle_linux.sh
 ```
+
+### Deploy the platform using the Firebase hosting
+
+1. Go to the repository's folder on your machine
+2. Go to _scripts/_
+3. In the computer's terminal
+4. Run the following script
+
+#### Windows
+
+*  It uses **npm**.
+```terminal
+$ sh hostDeploy_windows.sh
+```
+
+#### Linux
+
+*  **npm** is installed via `sudo-apt get install npm`.
+```terminal
+$ ./hostDeploy_linux.sh
+```
