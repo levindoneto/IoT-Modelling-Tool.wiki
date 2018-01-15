@@ -1,11 +1,11 @@
 ## Logging in and Signing Up
 
 ### Click the Button _Login/Register_
-![Homepage](https://user-images.githubusercontent.com/12832687/34921146-77c353b0-f97e-11e7-82a4-a9cc45e4b749.png)
+![Homepage](https://github.com/levindoneto/IoT-Modelling-Tool/blob/master/public/img/wiki/access-the-platform-1.png)
 
 #### You will be redirected to the following page
 
-![LoginAndRegister](https://user-images.githubusercontent.com/12832687/34921170-cd71e772-f97e-11e7-95a8-9c512b646ee8.png)
+![LoginAndRegister](https://github.com/levindoneto/IoT-Modelling-Tool/blob/master/public/img/wiki/access-the-platform-2.png)
 
 #### For the First Time
 
