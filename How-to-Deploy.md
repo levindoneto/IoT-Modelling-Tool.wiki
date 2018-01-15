@@ -15,7 +15,7 @@ $ git clone https://github.com/levindoneto/IoT-Modelling-Tool.git
 
 #### By Downloading the ZIP file
 
-In this (page)[https://github.com/levindoneto/IoT-Modelling-Tool]
+In this [page](https://github.com/levindoneto/IoT-Modelling-Tool)
 
 1. Click _Clone or download_
 2. Click _Download ZIP_
