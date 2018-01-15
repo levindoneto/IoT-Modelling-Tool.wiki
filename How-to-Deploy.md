@@ -37,6 +37,9 @@ $ sh init_Py2.sh
 $ sh init_Py3.sh
 ```
 #### Linux
+
+*  **Python** is by default already installed in the operating system Linux.
+
 ##### Python 2 or Superior
 ```terminal
 $ ./init_Py2.sh
