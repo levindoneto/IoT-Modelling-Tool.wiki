@@ -1,6 +1,7 @@
 ### Requirements for the operating system Windows
 * [NPM](https://www.npmjs.com/get-npm)
 * [Python](https://www.python.org/downloads)
+* [Git](http://gitforwindows.org)
 
 ### Get the Repository
 
