@@ -12,7 +12,7 @@
 1.  Click the button _Register_.
 2.  Fill the needed information out.
     * Email.
-    * Username.
+    * User (The username to log into the platform).
     * Password.
     * Is Admin (Admins have advanced options on the platform's menu).
 3.  Click the button _Register_.
