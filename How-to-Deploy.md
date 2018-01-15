@@ -27,6 +27,9 @@ In this [page](https://github.com/levindoneto/IoT-Modelling-Tool)
 3. In the computer's terminal
 4. Run the script which matches with your configurations (initIoT-MT_<YOUR_OS>-Python<PYTHON_VERSION>.sh)
 #### Windows
+##### Requirement
+*  [CygWin](https://cygwin.com/setup-x86_64.exe)
+
 ##### Python 2 or Superior
 ```terminal
 $ bash initIoT-MT_Linux-Python2.sh
