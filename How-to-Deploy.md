@@ -29,7 +29,7 @@ In this [page](https://github.com/levindoneto/IoT-Modelling-Tool)
 #### Windows
 ##### Python 2 or Superior
 ```terminal
-$ initIoT-MT_Linux-Python2.sh
+$ bash initIoT-MT_Linux-Python2.sh
 ```
 ##### Python 3 or Superior
 ```terminal
