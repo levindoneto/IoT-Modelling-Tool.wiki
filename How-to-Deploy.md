@@ -28,15 +28,15 @@ In this [page](https://github.com/levindoneto/IoT-Modelling-Tool)
 4. Run the script which matches with your configurations (initIoT-MT_<YOUR_OS>-Python<PYTHON_VERSION>.sh)
 #### Windows
 ##### Requirement
-*  [CygWin](https://cygwin.com/install.html)
+*  [CygWin](https://cygwin.com/install.html) or [GitHub for Windows](https://desktop.github.com) (Double-click on the scripts for running them).
 
 ##### Python 2 or Superior
 ```terminal
-$ bash initIoT-MT_Linux-Python2.sh
+$ sh initIoT-MT_Linux-Python2.sh
 ```
 ##### Python 3 or Superior
 ```terminal
-$ bash initIoT-MT_Linux-Python3.sh
+$ sh initIoT-MT_Linux-Python3.sh
 ```
 
 #### Linux
@@ -69,7 +69,7 @@ Go to [localhost:8080](http://localhost:8080)
 
 #### Windows
 ```terminal
-$ bash bundle.sh
+$ sh bundle.sh
 ```
 
 #### Linux
