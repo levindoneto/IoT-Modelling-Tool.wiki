@@ -69,7 +69,7 @@
 
 1.  Create or load a model onto the digital twin.
 2.  Click the button _Bind_ from the navigation bar.
-3.  The model will be then bound with the [MBP platform](192.168.209.176:8080/MBP/).
+3.  The model will be then bound with the [MBP platform](http://192.168.209.176:8080/MBP/).
 
 ### Help menu
 
