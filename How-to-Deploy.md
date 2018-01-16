@@ -26,18 +26,18 @@ In this [page](https://github.com/levindoneto/IoT-Modelling-Tool):
 1. Go to the repository's folder on your machine.
 2. Go to _scripts/_.
 3. In the computer's terminal.
-4. Run the right script which matches with your configurations (init_Py<PYTHON_VERSION>.sh).
+4. Run the right script which matches with your configurations (init_Python<PYTHON_VERSION>.sh).
 #### Windows
 ##### Requirement
 *  [CygWin](https://cygwin.com/install.html) or [GitHub for Windows](https://desktop.github.com) (Double-click on the scripts for running them).
 
 ##### Python 2.x
 ```terminal
-$ sh init_Py2.sh
+$ sh init_Python2.sh
 ```
 ##### Python 3.x
 ```terminal
-$ sh init_Py3.sh
+$ sh init_Python3.sh
 ```
 #### Linux
 
@@ -45,11 +45,11 @@ $ sh init_Py3.sh
 
 ##### Python 2.x
 ```terminal
-$ ./init_Py2.sh
+$ ./init_Python2.sh
 ```
 ##### Python 3.x
 ```terminal
-$ ./init_Py3.sh
+$ ./init_Python3.sh
 ```
 
 #### Access the Platform in a Browser
