@@ -96,7 +96,8 @@ $ bash bundle_linux.sh
 7.  When the process is complete, go to the [Firebase Console](https://console.firebase.google.com/project/iot-mt/hosting/main).
 8.  Select the options for the deployed platform.
 9.  Press the button _Rollback_.
-10.  The platform will be available on this [link](https://iot-mt.firebaseapp.com).
+10.  The status is gonna be changed to _Current_.
+11.  The platform will be available on this [link](https://iot-mt.firebaseapp.com).
 
 #### Windows
 
