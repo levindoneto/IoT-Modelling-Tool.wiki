@@ -1,6 +1,6 @@
-### Available for admin and normal users.
+**Available only for admin users.**
 
-### The page per se
+### Initial page
 
 ![1](https://github.com/levindoneto/IoT-Modelling-Tool/blob/master/public/img/wiki/my-account-1.png)
 
@@ -27,11 +27,11 @@
 
 #### There are two types of user
 
-* Admin User
-* Normal User
+* Admin User.
+* Normal User.
 
 #### Switch between the two types
 
-1. Press the switch button on the label _User as Admin_
+1. Press the switch button on the label _User as Admin_.
 
 ![4](https://github.com/levindoneto/IoT-Modelling-Tool/blob/master/public/img/wiki/my-account-4.png)
