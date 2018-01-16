@@ -26,7 +26,8 @@ In this [page](https://github.com/levindoneto/IoT-Modelling-Tool):
 1. Go to the repository's folder on your machine.
 2. Go to _scripts/_.
 3. In the computer's terminal.
-4. Run the right script which matches with your configurations (init_Py<PYTHON_VERSION>.sh).
+4. Run the right script which matches with your configurations (init_Py<2||3>.sh).
+
 #### Windows
 ##### Requirement
 *  [CygWin](https://cygwin.com/install.html) or [GitHub for Windows](https://desktop.github.com) (Double-click on the scripts for running them).
@@ -72,7 +73,7 @@ Go to [localhost:8080](http://localhost:8080).
 
 #### Windows
 
-*  It uses **npm**.
+*  It uses **NodeJS**.
 ```terminal
 $ sh bundle_windows.sh
 ```
@@ -94,14 +95,14 @@ $ bash bundle_linux.sh
 
 #### Windows
 
-*  It uses **npm**.
+*  It uses **NodeJS**.
 ```terminal
 $ sh hostDeploy_windows.sh
 ```
 
 #### Linux
 
-*  **Node JS** is installed during the execution of the script.
+*  **Node JS** is set up during the execution of the script.
 ```terminal
 $ bash hostDeploy_linux.sh
 ```
