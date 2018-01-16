@@ -1,7 +1,7 @@
 ### Requirements for the operating system Windows
 
 * [Git](http://gitforwindows.org)
-* [NPM](https://www.npmjs.com/get-npm)
+* [Node JS](https://www.npmjs.com/get-npm)
 * [Python](https://www.python.org/downloads)
 
 ### Get the Repository
