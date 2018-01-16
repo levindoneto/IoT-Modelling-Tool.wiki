@@ -93,6 +93,10 @@ $ bash bundle_linux.sh
 4.  Run the right script according to your operating system.
 5.  Select the option `Hosting: Configure and deploy Firebase Hosting sites`.
 6.  Fill out the needed information (Google account and type of deployment).
+7.  When the process is complete, go to the [Firebase Console](https://console.firebase.google.com/project/iot-mt/hosting/main).
+8.  Select the options for the deployed platform.
+9.  Press the button _Rollback_.
+10.  The platform will be available on this [link](https://iot-mt.firebaseapp.com).
 
 #### Windows
 
