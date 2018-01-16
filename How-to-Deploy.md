@@ -45,11 +45,11 @@ $ sh init_Python3.sh
 
 ##### Python 2.x
 ```terminal
-$ ./init_Python2.sh
+$ bash init_Python2.sh
 ```
 ##### Python 3.x
 ```terminal
-$ ./init_Python3.sh
+$ bash init_Python3.sh
 ```
 
 #### Access the Platform in a Browser
@@ -79,9 +79,9 @@ $ sh bundle_windows.sh
 
 #### Linux
 
-*  **Node JS** is installed during the exection of the script.
+*  **Node JS** is installed during the execution of the script.
 ```terminal
-$ ./bundle_linux.sh
+$ bash bundle_linux.sh
 ```
 
 ### Deploy the platform using the Firebase hosting
@@ -100,7 +100,7 @@ $ sh hostDeploy_windows.sh
 
 #### Linux
 
-*  **Node JS** is installed during the exection of the script.
+*  **Node JS** is installed during the execution of the script.
 ```terminal
-$ ./hostDeploy_linux.sh
+$ bash hostDeploy_linux.sh
 ```
