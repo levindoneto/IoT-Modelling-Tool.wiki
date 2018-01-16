@@ -77,7 +77,7 @@ Go to [localhost:8080](http://localhost:8080).
 $ sh bundle_windows.sh
 ```
 
-#### Linux
+#### Linux (Except Ubuntu 16.04)
 
 *  **Node JS** is installed during the execution of the script.
 ```terminal
