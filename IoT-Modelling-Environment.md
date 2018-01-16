@@ -1,4 +1,4 @@
-### Available for admin and normal users
+**Available for admin and normal users.**
 
 ### Initial page
 
