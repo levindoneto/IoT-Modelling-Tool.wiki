@@ -1,4 +1,4 @@
-### Available only for admin users
+**Available only for admin users.**
 
 1.  Fill out the inputs. 
     * The maximum size allowed for the icon is 2 Mb.
