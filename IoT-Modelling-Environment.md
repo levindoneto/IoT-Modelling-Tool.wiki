@@ -16,7 +16,7 @@
 
 ### Create a digital twin
 
-* The list of details for each device and component is synchronized in real-time with the used database.
+* The list of details for each device and component is synchronized in real-time with the database.
 
 1.  Drag the components/devices onto the box in the middle.
 
@@ -63,7 +63,7 @@
 
 #### Requirements
 
-*  Be in the VPN [asa1.informatik.uni-stuttgart.de](asa1.informatik.uni-stuttgart.de). [Cisco AnyConnect Secure Mobility Client](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html) may be used in the operating system Windows to achieve the connection. 
+*  Be in the VPN `asa1.informatik.uni-stuttgart.de`. [Cisco AnyConnect Secure Mobility Client](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html) may be used in the operating system Windows to achieve the connection. 
 
 #### How to bind a model
 
