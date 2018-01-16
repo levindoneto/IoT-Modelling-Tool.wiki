@@ -87,11 +87,12 @@ $ bash bundle_linux.sh
 
 ### Deploy the platform using the Firebase hosting
 
-1. Go to the repository's folder on your machine.
-2. Go to _scripts/_.
-3. In the computer's terminal.
-4. Run the right script according to your operating system.
-5. Fill out the needed information (Google account and type of deployment).
+1.  Go to the repository's folder on your machine.
+2.  Go to _scripts/_.
+3.  In the computer's terminal.
+4.  Run the right script according to your operating system.
+5.  Select the option `Hosting: Configure and deploy Firebase Hosting sites`.
+6.  Fill out the needed information (Google account and type of deployment).
 
 #### Windows
 
