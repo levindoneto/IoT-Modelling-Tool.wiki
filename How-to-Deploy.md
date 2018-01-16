@@ -105,3 +105,17 @@ $ sh hostDeploy_windows.sh
 ```terminal
 $ bash hostDeploy_linux.sh
 ```
+
+### Remove the hosted platform with Firebase
+
+#### Windows
+
+```terminal
+$ firebase hosting:disable
+```
+
+#### Linux
+
+```terminal
+$ sudo firebase hosting:disable
+```
