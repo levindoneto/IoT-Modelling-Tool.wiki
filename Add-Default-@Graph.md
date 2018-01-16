@@ -1,4 +1,4 @@
-### Available only for admin users
+**Available only for admin users.**
 
 ### For adding a new IoT Lite element context
 
