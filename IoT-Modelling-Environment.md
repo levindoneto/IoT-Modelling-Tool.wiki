@@ -16,6 +16,8 @@
 
 ### Create a digital twin
 
+* The list of details for each device and component is synchronized in real-time with the used database.
+
 1.  Drag the components/devices onto the box in the middle.
 
 #### Create connections between components and devices
@@ -56,6 +58,18 @@
 ![IoT Modelling Environment 1](https://github.com/levindoneto/IoT-Modelling-Tool/blob/master/public/img/wiki/iot-modelling-env-8.png)
 
 ![IoT Modelling Environment 1](https://github.com/levindoneto/IoT-Modelling-Tool/blob/master/public/img/wiki/iot-modelling-env-9.png)
+
+### Bind models
+
+#### Requirements
+
+*  Be in the VPN [asa1.informatik.uni-stuttgart.de](asa1.informatik.uni-stuttgart.de). [Cisco AnyConnect Secure Mobility Client](https://www.cisco.com/c/en/us/support/security/anyconnect-secure-mobility-client/tsd-products-support-series-home.html) may be used in the operating system Windows to achieve the connection. 
+
+#### How to bind a model
+
+1.  Create or load a model onto the digital twin.
+2.  Click the button _Bind_ from the navigation bar.
+3.  The model will be then bound with the [MBP platform](192.168.209.176:8080/MBP/).
 
 ### Help menu
 
