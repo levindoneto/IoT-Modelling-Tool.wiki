@@ -79,7 +79,7 @@ $ sh bundle_windows.sh
 
 #### Linux
 
-*  **npm** is installed via `sudo-apt get install npm`.
+*  **Node JS** is installed during the exection of the script.
 ```terminal
 $ ./bundle_linux.sh
 ```
@@ -100,7 +100,7 @@ $ sh hostDeploy_windows.sh
 
 #### Linux
 
-*  **npm** is installed via `sudo-apt get install npm`.
+*  **Node JS** is installed during the exection of the script.
 ```terminal
 $ ./hostDeploy_linux.sh
 ```
