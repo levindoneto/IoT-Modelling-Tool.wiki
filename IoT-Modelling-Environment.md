@@ -59,6 +59,16 @@
 
 ![IoT Modelling Environment 1](https://github.com/levindoneto/IoT-Modelling-Tool/blob/master/public/img/wiki/iot-modelling-env-9.png)
 
+### Edit devices' and components' information
+
+#### Devices
+
+#### Components
+
+##### Sensors
+
+##### Actuators
+
 ### Bind models
 
 #### Requirements
