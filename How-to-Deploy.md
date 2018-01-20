@@ -64,7 +64,7 @@ Go to [localhost:8080](http://localhost:8080).
 * [Microsoft Edge](https://www.microsoft.com/en-us/windows/microsoft-edge)
 * [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/)
 
-### Bundle the Scripts in Case of Modifications in the [Digital Environment](https://github.com/levindoneto/IoT-Modelling-Tool/tree/master/public/app/modules/dashboard/digital_environment)
+### Bundle the scripts in case of modifications in the [Digital Environment](https://github.com/levindoneto/IoT-Modelling-Tool/tree/master/public/app/modules/dashboard/digital_environment)
 
 1. Go to the repository's folder on your machine.
 2. Go to _scripts/_.
