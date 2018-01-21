@@ -59,15 +59,27 @@
 
 ![IoT Modelling Environment 1](https://github.com/levindoneto/IoT-Modelling-Tool/blob/master/public/img/wiki/iot-modelling-env-9.png)
 
-### Edit devices' and components' information
+### Editable Properties
+
+**Type:** `owl:Restriction`.
 
 #### Devices
 
+##### IP
+
+**Format:** `abc.def.ghi.jkl`, being a - l integers from 0 to 10.
+
+##### MAC Address
+
+**Format:** `abcdefghijkl`, being a - l integers from 0 to 10.
+
+* The backend formats the MAC Address to the `ab-cd-ef-gh-ij-kl` format.
+
 #### Components
 
-##### Sensors
+##### Value (Only for sensors)
 
-##### Actuators
+**Type:** Number.
 
 ### Bind models
 
