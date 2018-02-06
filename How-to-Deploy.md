@@ -63,6 +63,7 @@ Go to [localhost:8080](http://localhost:8080).
 * [Google Chrome](https://www.google.com/chrome/index.html)
 * [Microsoft Edge](https://www.microsoft.com/en-us/windows/microsoft-edge)
 * [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/)
+* [Vivaldi](https://vivaldi.com/)
 
 ### Bundle the scripts in case of modifications in the [Digital Environment](https://github.com/levindoneto/IoT-Modelling-Tool/tree/master/public/app/modules/dashboard/digital_environment)
 
